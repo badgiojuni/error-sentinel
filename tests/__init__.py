@@ -1,0 +1,1 @@
+"""Tests pour Error Sentinel."""
